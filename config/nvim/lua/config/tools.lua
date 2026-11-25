@@ -28,6 +28,7 @@ return {
     parsers = {
         "json",
         "yaml",
+        "toml",
         "html",
         "markdown",
         "markdown_inline",
