@@ -47,5 +47,6 @@ return {
         "javascript",
         "css",
         "go",
+        "rosidl",
     },
 }

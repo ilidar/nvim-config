@@ -3,5 +3,8 @@ vim.filetype.add({
         c4 = "likec4",
         likec4 = "likec4",
         kit = "toml",
+        msg = "rosidl",
+        srv = "rosidl",
+        action = "rosidl",
     },
 })

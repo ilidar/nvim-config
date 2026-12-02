@@ -14,6 +14,19 @@ return {
             local group = vim.api.nvim_create_augroup("treesitter_setup", { clear = true })
             local ensure_installed = require("config.tools").parsers
 
+            vim.api.nvim_create_autocmd("User", {
+                group = group,
+                pattern = "TSUpdate",
+                callback = function()
+                    require("nvim-treesitter.parsers").rosidl = {
+                        install_info = {
+                            url = "https://github.com/ilidar/tree-sitter-rosidl",
+                            queries = "queries",
+                        },
+                    }
+                end,
+            })
+
             vim.api.nvim_create_autocmd("FileType", {
                 group = group,
                 callback = function(event)

@@ -104,8 +104,9 @@ return {
                 capabilities = capabilities,
             })
 
-            -- Use the standalone LikeC4 server available on PATH.
+            -- Standalone servers available on PATH.
             vim.lsp.enable("likec4")
+            vim.lsp.enable("rosidl")
         end,
     },
 }
